@@ -7,7 +7,7 @@ import {
   StyleSheet,
   Alert,
 } from 'react-native';
-// Novo Módulo
+// Primeiro Modulo
 
 const Welcome = () => {
   const [userName, setUserName] = useState('');
